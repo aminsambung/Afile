@@ -1,6 +1,6 @@
 /storage/emulated/0/.VivoCamera/Afile/app/src/main/java/com/aminsambung/afile
 package com.example.spacelens
-
+/storage/emulated/0/.VivoCamera/Afile/app/src/main/res/layout
 import android.content.Context
 import android.graphics.*
 import android.util.AttributeSet
