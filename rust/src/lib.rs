@@ -117,7 +117,9 @@ pub extern "system" fn Java_com_aminsambung_afile_RustBridge_getStorageStats(
         }
     }
 
-    let json = serde_json::to_string(&stats).unwrap_or_else(|_| "{"total":0,"free":0}".to_string());
+    // Perbaikan: menggunakan raw string literal r#"..."# agar tidak perlu escape kutip
+    let json = serde_json::to_string(&stats)
+        .unwrap_or_else(|_| r#"{"total":0,"free":0}"#.to_string());
     env.new_string(json).unwrap().into_raw()
 }
 
