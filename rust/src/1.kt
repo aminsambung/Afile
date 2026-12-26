@@ -8,7 +8,7 @@ import android.view.MotionEvent
 import android.view.View
 import kotlin.math.cos
 import kotlin.math.sin
-
+/storage/emulated/0/.VivoCamera/Afile/rust/src
 data class BubbleNode(
     val file: FileNode,
     var x: Float = 0f,
